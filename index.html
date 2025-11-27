@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather App</h1>
+        
+
+        
+        <div class="search-section">
+            <input type="text" id="locationInput" placeholder="Enter city, ZIP code, or coordinates">
+            <button id="searchBtn">Get Weather</button>
+            <button id="locationBtn">Use Current Location</button>
+        </div>
+        
+        <div id="locationDisplay" class="location-display hidden">
+            <span>Your current location: </span>
+            <span id="currentLocationText"></span>
+        </div>
+
+        <div id="currentWeather" class="weather-card hidden">
+            <h2>Current Weather</h2>
+            <div class="weather-info">
+                <div class="weather-main">
+                    <img id="weatherIcon" src="" alt="Weather Icon">
+                    <div class="temp-info">
+                        <span id="temperature"></span>
+                        <span id="description"></span>
+                    </div>
+                </div>
+                <div class="weather-details">
+                    <div class="detail">
+                        <span>Humidity:</span>
+                        <span id="humidity"></span>
+                    </div>
+                    <div class="detail">
+                        <span>Wind Speed:</span>
+                        <span id="windSpeed"></span>
+                    </div>
+                    <div class="detail">
+                        <span>Location:</span>
+                        <span id="location"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="forecast" class="forecast-section hidden">
+            <h2>5-Day Forecast</h2>
+            <div id="forecastCards" class="forecast-cards"></div>
+        </div>
+
+        <div id="error" class="error hidden">
+            <span id="errorText"></span>
+            <button id="closeError" class="close-btn">×</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
